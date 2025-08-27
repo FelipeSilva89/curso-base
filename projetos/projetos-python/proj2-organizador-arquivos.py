@@ -10,13 +10,13 @@ caminho = filedialog.askdirectory(title="Escolha a pasta:")
 lista_arquivos = os.listdir(caminho)
 
 locais = {
-    "imagens": [".png",".jpeg",".jpg",".gif",".JPEG",".JPG"],
+    "imagens": [".png",".jpeg",".jpg",".gif",".JPEG",".JPG","heic",".HEIC"],
     "videos": [".mp4"],
     "compactados": [".zip",".rar",],
     "planilhas": [".xlsx",".xls",".csv"],
     "docs": [".doc", ".DOC", ".docx", ".DOCX", ".txt"],
     "pdf": [".pdf"],
-    "executaveis": [".exe"],
+    "executaveis": [".exe",".msi"]
 }
 
 for arquivo in lista_arquivos:
